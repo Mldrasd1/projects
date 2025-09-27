@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.sendbuttun {
+  background-color: rgb(218, 16, 218);
+  padding: 12px 20px;
+  color: white;
+  margin-left: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+}
+.textinput {
+  padding: 12px 15px;
+ border-width: 1px;
+  border-radius: 10px;
+  font-size: 15px;
+  flex-grow: 1;
+}
+.textboc {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+
+}
+.page {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.userChateMessage{
+  display: flex;
+  justify-content: end;
+  align-items: start;
+}
+.robotChateMessage{
+  display: flex;
+  justify-content: start;
+  align-items: start;
+}
+.theMessageText {
+  background-color: rgb(238, 238, 238);
+  padding: 15px 20px;
+  border-radius:10px ;
+  margin-right: 10px;
+  margin-left: 10px;
+  margin-bottom: 20px;
+  max-width: 300px;
+}
+.chateMessageProfile{
+  width: 50px;
+  border-radius: 250px;
+}
+.chatMesseges {
+  flex-grow: 1;
+  margin-top: 20px;
+  overflow:auto;
+  
+}
+.chatMesseges::-webkit-scrollbar {
+  display: none;
+}
